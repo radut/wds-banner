@@ -32,5 +32,9 @@
     "html-entities": "^2.6.0",
     "style-loader": "^4.0.0",
     "url": "^0.11.4"
+  },
+  "overrides": {
+    "websocket-driver": "^0.8.3",
+    "uuid": "^11.1.1"
   }
 }
